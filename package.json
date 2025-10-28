@@ -1,0 +1,25 @@
+{
+  "name": "nim-q-learning",
+  "version": "1.0.0",
+  "description": "Q-Learning agent that learns to play Nim Misère through self-play",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "train": "ts-node src/training/trainer.ts",
+    "play": "ts-node src/demo/play.ts",
+    "dev": "ts-node"
+  },
+  "keywords": [
+    "q-learning",
+    "reinforcement-learning",
+    "nim",
+    "game-ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
